@@ -43,3 +43,17 @@ For the signature action, compare the **rendered** circle, glyph center, neighbo
 - Leave bezel gestures to the system. Provide a discoverable equivalent for gestures unavailable on a port. Support visible trackpad focus and logical traversal on Classic. Keep gestures reversible and transitions responsive. Limit combined effects to two per element.
 - Test larger type, screen-reader labels, non-color cues and keyboard reach. Compare actual margins, alignment, type, rendered glyph bounds and theme colors at the chosen viewport. Separate measured differences from visual estimates.
 - For an audit, prioritize findings by task impact. Give the observation, source page and concrete correction. For an implementation, report the states and devices actually checked.
+
+## Optical review
+
+Apply these five checks to peer icons, controls and repeated UI elements. This is an additional review standard introduced in this skill. Historical platform specifications still apply.
+
+1. **Visually aligned** — compare visible edges, baselines, spacing and internal details across each row and column.
+2. **Visually proportional** — preserve natural shapes and balance visual weight, stroke thickness, detail and negative space against the group.
+3. **Visually centered** — center each symbol within its container, then center the complete object in its slot. Account for asymmetric details and directional shapes.
+4. **Visually the same height** — compare apparent tops and bottoms. Adjust rounded or pointed extremes when they look shorter than flat edges.
+5. **Visually the same width** — compare apparent side edges and breathing room independently of height. Redraw narrow or wide forms as needed without stretching them.
+
+Render the set side by side at actual target size, including its smallest export. Compare visible artwork before effects, then inspect the finished result in context. Use guides to catch offsets and remove them for a final visual check. Equal canvases and passing bounds checks alone cannot establish optical balance. Preserve hit areas and intentional hierarchy. Correct outliers and recheck their neighbors. Report any unverified size or deliberate exception.
+
+Compare action glyphs within their density bucket. Center the signature glyph inside its raised circle and preserve the circle’s intentional prominence.
