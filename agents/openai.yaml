@@ -1,0 +1,4 @@
+interface:
+  display_name: "BlackBerry 10 · Cascades UI"
+  short_description: "Design and review apps with BlackBerry 10.3 UI guidance"
+  default_prompt: "Use $cascades-ui to review this screen against BlackBerry 10.3 UI guidelines and suggest precise changes with page references."
